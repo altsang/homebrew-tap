@@ -1,8 +1,8 @@
 class ClaudeTandem < Formula
   desc "Run several Claude accounts side by side on a Mac, and hand work between them"
   homepage "https://github.com/altsang/claude-tandem"
-  url "https://github.com/altsang/claude-tandem/archive/refs/tags/v1.3.6.tar.gz"
-  sha256 "9ea873c3fb72a8539cc8bcf85a70da2f573ed98239a8526c38dfe2ee4df03234"
+  url "https://github.com/altsang/claude-tandem/archive/refs/tags/v1.4.0.tar.gz"
+  sha256 "a811f5bdf93e946a8f5830f0e1d647dd9f8e4605c3022eafe0da2cce3abec83f"
   license "GPL-3.0-or-later"
   head "https://github.com/altsang/claude-tandem.git", branch: "main"
 
@@ -11,7 +11,7 @@ class ClaudeTandem < Formula
   depends_on "python@3.14"
 
   def install
-    libexec.install "bin", "macos", "skills", "VERSION"
+    libexec.install "bin", "macos", "skills", "docs", "VERSION"
     # The scripts find their own files from their path, and record it in the menu-bar app and
     # the Dock launchers they build. Point them at opt/, which survives upgrades; the Cellar doesn't.
     python = formula_opt_libexec("python@3.14")/"bin"
