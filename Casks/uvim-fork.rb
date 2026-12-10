@@ -1,6 +1,6 @@
 cask "uvim-fork" do
-  version "1.1.2-fork.4"
-  sha256 "9aa1938e481f7550caf6ac8888a14d6e06a104269f25a0e6475c840bcc111a6b"
+  version "1.1.2-fork.5"
+  sha256 "ca5a6e5ac29aa3e1df5ceeaa2bbc5290c9f272948eb36c247de3ef1eb8509ea6"
 
   url "https://github.com/altsang/uvim/releases/download/v#{version}/uvim-#{version}.zip"
   name "uvim (altsang fork)"
