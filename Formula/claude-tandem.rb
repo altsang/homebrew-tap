@@ -1,8 +1,8 @@
 class ClaudeTandem < Formula
   desc "Run several Claude accounts side by side on a Mac, and hand work between them"
   homepage "https://github.com/altsang/claude-tandem"
-  url "https://github.com/altsang/claude-tandem/archive/refs/tags/v1.6.5.tar.gz"
-  sha256 "0056f60fee7f9079908526aec1e904b93a866dac9cb25ff7ec26138692587ac3"
+  url "https://github.com/altsang/claude-tandem/archive/refs/tags/v1.6.6.tar.gz"
+  sha256 "73f7df1fca66d9e8f18092e301d80d1260374d53b174ce3e408fad0b95d3bfb2"
   license "GPL-3.0-or-later"
   head "https://github.com/altsang/claude-tandem.git", branch: "main"
 
